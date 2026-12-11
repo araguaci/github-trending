@@ -1,197 +1,194 @@
-## 2026-12-10
+## 2026-12-11
 
 #### trending
-* [langbot-app / LangBot](https://github.com/langbot-app/LangBot) ⭐ 21,618: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-* [magnitudedev / magnitude](https://github.com/magnitudedev/magnitude) ⭐ 16,280: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-* [mksglu / context-mode](https://github.com/mksglu/context-mode) ⭐ 35,812: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-* [forcedotcom / sf-skills](https://github.com/forcedotcom/sf-skills) ⭐ 1,317: Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-* [NousResearch / hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 270,155: The agent that grows with you
-* [hindsightai / hindsight](https://github.com/hindsightai/hindsight) ⭐ 69,589: Hindsight: Agent Memory That Learns
-* [XiaomingX / ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) ⭐ 10,880: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.
-* [zed-industries / gpui](https://github.com/zed-industries/gpui) ⭐ 4,428: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-* [koala73 / worldmonitor](https://github.com/koala73/worldmonitor) ⭐ 92,205: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-* [MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) ⭐ 2,947: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-* [elastic / elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 79,406: Free and Open Source, Distributed, RESTful Search Engine
-* [PurpleDoubleD / locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ⭐ 7,207: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+* [mksglu / context-mode](https://github.com/mksglu/context-mode) ⭐ 36,633: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+* [cloudflare / security-audit-skill](https://github.com/cloudflare/security-audit-skill) ⭐ 85,035: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+* [langbot-app / LangBot](https://github.com/langbot-app/LangBot) ⭐ 22,957: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+* [koala73 / worldmonitor](https://github.com/koala73/worldmonitor) ⭐ 92,865: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+* [KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) ⭐ 23,433: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+* [hindsightai / hindsight](https://github.com/hindsightai/hindsight) ⭐ 70,746: Hindsight: Agent Memory That Learns
+* [forcedotcom / sf-skills](https://github.com/forcedotcom/sf-skills) ⭐ 1,491: Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+* [MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) ⭐ 3,302: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+* [MervinPraison / PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 10,020: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+* [DietrichGebert / ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 209,258: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+* [weave-os / router](https://github.com/weave-os/router) ⭐ 5,980: Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
+* [PathOfBuildingCommunity / PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) ⭐ 2,081: 
+* [XiaomingX / ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) ⭐ 12,068: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.
+* [zed-industries / gpui](https://github.com/zed-industries/gpui) ⭐ 5,326: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+* [xtool-org / xtool](https://github.com/xtool-org/xtool) ⭐ 17,405: Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 
 #### c#
-* [luka-dev / mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) ⭐ 636: Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
-* [madler / zlib](https://github.com/madler/zlib) ⭐ 7,367: A massively spiffy yet delicately unobtrusive compression library.
-* [dikeckaan / mu300-linux](https://github.com/dikeckaan/mu300-linux) ⭐ 1,090: Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
-* [bmdhacks / malisx2](https://github.com/bmdhacks/malisx2) ⭐ 281: Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator
-* [zephyrproject-rtos / zephyr](https://github.com/zephyrproject-rtos/zephyr) ⭐ 17,311: Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
-* [effekseer / Effekseer](https://github.com/effekseer/Effekseer) ⭐ 2,498: 
-* [valinet / ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) ⭐ 34,527: This project aims to enhance the working environment on Windows
-* [NVIDIA-RTX / Streamline](https://github.com/NVIDIA-RTX/Streamline) ⭐ 1,583: Streamline Integration Framework
-* [antirez / ds4](https://github.com/antirez/ds4) ⭐ 24,572: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-* [facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) ⭐ 3,125: Open source SDK to build Muse gadgets
-* [micropython / micropython](https://github.com/micropython/micropython) ⭐ 22,340: MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
-* [LiberNT / LiberNT](https://github.com/LiberNT/LiberNT) ⭐ 2,857: A free Windows-compatible Operating System
-* [Klipper3d / klipper](https://github.com/Klipper3d/klipper) ⭐ 12,180: Klipper is a 3d-printer firmware
-* [apache / nuttx](https://github.com/apache/nuttx) ⭐ 4,160: Apache NuttX is a mature, real-time embedded operating system (RTOS)
-* [pgvector / pgvector](https://github.com/pgvector/pgvector) ⭐ 23,996: Open-source vector similarity search for Postgres
-* [containers / bubblewrap](https://github.com/containers/bubblewrap) ⭐ 9,817: Low-level unprivileged sandboxing tool used by Flatpak and similar projects
+* [Gamer92000 / echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ⭐ 1,999: Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+* [stackia / rtp2httpd](https://github.com/stackia/rtp2httpd) ⭐ 2,724: Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
+* [madler / zlib](https://github.com/madler/zlib) ⭐ 7,372: A massively spiffy yet delicately unobtrusive compression library.
+* [zephyrproject-rtos / zephyr](https://github.com/zephyrproject-rtos/zephyr) ⭐ 17,320: Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
+* [bmdhacks / malisx2](https://github.com/bmdhacks/malisx2) ⭐ 288: Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator
+* [sonic-net / sonic-buildimage](https://github.com/sonic-net/sonic-buildimage) ⭐ 1,046: Scripts which perform an installable binary image build for SONiC
+* [micropython / micropython](https://github.com/micropython/micropython) ⭐ 22,341: MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
+* [facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) ⭐ 3,145: Open source SDK to build Muse gadgets
+* [Mbed-TLS / mbedtls](https://github.com/Mbed-TLS/mbedtls) ⭐ 7,119: An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.
+* [antirez / ds4](https://github.com/antirez/ds4) ⭐ 24,580: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+* [effekseer / Effekseer](https://github.com/effekseer/Effekseer) ⭐ 2,525: 
+* [HandBrake / HandBrake](https://github.com/HandBrake/HandBrake) ⭐ 25,339: HandBrake's development repository
 
 #### c++
-* [google / googletest](https://github.com/google/googletest) ⭐ 39,862: GoogleTest - Google Testing and Mocking Framework
-* [ArduPilot / ardupilot](https://github.com/ArduPilot/ardupilot) ⭐ 16,549: ArduPlane, ArduCopter, ArduRover, ArduSub source
-* [phforner0 / Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) ⭐ 349: Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
-* [man-group / ArcticDB](https://github.com/man-group/ArcticDB) ⭐ 2,886: ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.
-* [JakeATX / llamAmpere](https://github.com/JakeATX/llamAmpere) ⭐ 541: llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (temp=1): 340TPS (5.9K prefill) at 100k depth on qwen4 35a3b; 120+ tok/s at 100k depth for qwen 27b; Supports low memory (12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth
-* [simplefoc / Arduino-FOC](https://github.com/simplefoc/Arduino-FOC) ⭐ 3,209: Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library
-* [incoai / splash](https://github.com/incoai/splash) ⭐ 3,858: A local inference engine for Apple silicon, built around the model.
-* [kvcache-ai / Mooncake](https://github.com/kvcache-ai/Mooncake) ⭐ 7,250: Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
-* [protocolbuffers / protobuf](https://github.com/protocolbuffers/protobuf) ⭐ 72,224: Protocol Buffers - Google's data interchange format
-* [noctalia-dev / noctalia](https://github.com/noctalia-dev/noctalia) ⭐ 12,618: A sleek, customizable desktop shell crafted for Wayland.
-* [zeux / meshoptimizer](https://github.com/zeux/meshoptimizer) ⭐ 9,438: Mesh optimization library that makes meshes smaller and faster to render
-* [LingCore / WinShun](https://github.com/LingCore/WinShun) ⭐ 1,766: Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
-* [optiscaler / OptiScaler](https://github.com/optiscaler/OptiScaler) ⭐ 13,483: OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
-* [jesdga95 / basalt](https://github.com/jesdga95/basalt) ⭐ 5,608: Local inference engine optimized for NVIDIA Blackwell
-* [noctalia-dev / umbriel](https://github.com/noctalia-dev/umbriel) ⭐ 2,252: A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
-* [aseprite / aseprite](https://github.com/aseprite/aseprite) ⭐ 41,482: Animated sprite editor & pixel art tool (Windows, macOS, Linux)
+* [incoai / splash](https://github.com/incoai/splash) ⭐ 3,962: A local inference engine for Apple silicon, built around the model.
+* [jrouwe / JoltPhysics](https://github.com/jrouwe/JoltPhysics) ⭐ 13,070: A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
+* [simdjson / simdjson](https://github.com/simdjson/simdjson) ⭐ 24,892: Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks
+* [duckdb / duckdb](https://github.com/duckdb/duckdb) ⭐ 44,000: DuckDB is a high-performance analytical database system
+* [google / googletest](https://github.com/google/googletest) ⭐ 39,869: GoogleTest - Google Testing and Mocking Framework
+* [ceph / ceph](https://github.com/ceph/ceph) ⭐ 17,317: Ceph is a distributed object, block, and file storage platform
+* [kvcache-ai / Mooncake](https://github.com/kvcache-ai/Mooncake) ⭐ 7,259: Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
+* [man-group / ArcticDB](https://github.com/man-group/ArcticDB) ⭐ 2,926: ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.
+* [opencv / opencv](https://github.com/opencv/opencv) ⭐ 91,987: Open Source Computer Vision Library
+* [lballabio / QuantLib](https://github.com/lballabio/QuantLib) ⭐ 7,894: The QuantLib C++ library
+* [jesdga95 / basalt](https://github.com/jesdga95/basalt) ⭐ 6,075: Local inference engine optimized for NVIDIA Blackwell
+* [LingCore / WinShun](https://github.com/LingCore/WinShun) ⭐ 1,858: Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
+* [Atmosphere-NX / Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) ⭐ 20,537: Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.
 
 #### go
-* [grafana / loki](https://github.com/grafana/loki) ⭐ 29,636: Like Prometheus, but for logs.
-* [weave-os / router](https://github.com/weave-os/router) ⭐ 5,827: Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
-* [bex-co / bex](https://github.com/bex-co/bex) ⭐ 1,949: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
-* [google / ax](https://github.com/google/ax) ⭐ 15,216: Agent Executor (AX) is Google's open agentic orchestration runtime
-* [goharbor / harbor](https://github.com/goharbor/harbor) ⭐ 30,151: Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
-* [rancher / rancher](https://github.com/rancher/rancher) ⭐ 26,432: Complete container management platform
-* [grafana / alloy](https://github.com/grafana/alloy) ⭐ 3,745: OpenTelemetry Collector distribution with programmable pipelines
-* [trufflesecurity / trufflehog](https://github.com/trufflesecurity/trufflehog) ⭐ 29,998: Find, verify, and analyze leaked credentials
-* [egoist / mygo](https://github.com/egoist/mygo) ⭐ 8,115: Develop desktop apps with native UI or web frontend in Go
-* [golangci / golangci-lint](https://github.com/golangci/golangci-lint) ⭐ 19,590: Fast linters runner for Go
-* [prometheus / prometheus](https://github.com/prometheus/prometheus) ⭐ 68,506: The Prometheus monitoring system and time series database.
-* [superplanehq / superplane](https://github.com/superplanehq/superplane) ⭐ 10,386: Open source workflow engine for building and running your software factory.
-* [CarterPerez-dev / Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) ⭐ 10,024: Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
-* [multica-ai / multica](https://github.com/multica-ai/multica) ⭐ 60,029: The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
-* [fluxcd / flux2](https://github.com/fluxcd/flux2) ⭐ 8,785: Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
-* [netbirdio / netbird](https://github.com/netbirdio/netbird) ⭐ 31,690: NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
-* [istio / istio](https://github.com/istio/istio) ⭐ 38,575: Connect, secure, control, and observe services.
-* [kubernetes / kubernetes](https://github.com/kubernetes/kubernetes) ⭐ 128,945: Production-Grade Container Scheduling and Management
-* [zitadel / zitadel](https://github.com/zitadel/zitadel) ⭐ 15,768: ZITADEL - Identity infrastructure, simplified for you.
-* [helm / helm](https://github.com/helm/helm) ⭐ 30,824: The Kubernetes Package Manager
-* [etcd-io / etcd](https://github.com/etcd-io/etcd) ⭐ 52,707: Distributed reliable key-value store for the most critical data of a distributed system
-* [hatchet-dev / hatchet](https://github.com/hatchet-dev/hatchet) ⭐ 8,416: 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
-* [grafana / mcp-grafana](https://github.com/grafana/mcp-grafana) ⭐ 3,752: MCP server for Grafana
+* [weave-os / router](https://github.com/weave-os/router) ⭐ 5,980: Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
+* [sundowndev / phoneinfoga](https://github.com/sundowndev/phoneinfoga) ⭐ 18,839: Information gathering framework for phone numbers
+* [yetone / magpie](https://github.com/yetone/magpie) ⭐ 47,905: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+* [HelixDB / helix-foundry](https://github.com/HelixDB/helix-foundry) ⭐ 2,491: Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+* [Gentleman-Programming / engram](https://github.com/Gentleman-Programming/engram) ⭐ 8,526: Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
+* [RuoJi6 / ARTEX](https://github.com/RuoJi6/ARTEX) ⭐ 3,719: Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+* [BaaRai / ARTEX](https://github.com/BaaRai/ARTEX) ⭐ 37,943: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+* [betterleaks / betterleaks](https://github.com/betterleaks/betterleaks) ⭐ 3,305: Find leaked secrets everywhere.
+* [temporalio / temporal](https://github.com/temporalio/temporal) ⭐ 25,019: Temporal service
+* [multica-ai / multica](https://github.com/multica-ai/multica) ⭐ 60,166: The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
+* [GitHubSecurityLab / gh-secure](https://github.com/GitHubSecurityLab/gh-secure) ⭐ 797: A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.
+* [GoogleCloudPlatform / scion](https://github.com/GoogleCloudPlatform/scion) ⭐ 2,180: 
+* [bitxeno / atvloadly](https://github.com/bitxeno/atvloadly) ⭐ 1,898: Easily sideload the IPA to AppleTV
+* [gastownhall / beads](https://github.com/gastownhall/beads) ⭐ 29,582: Beads - A memory upgrade for your coding agent
+* [modelcontextprotocol / registry](https://github.com/modelcontextprotocol/registry) ⭐ 7,559: A community driven registry service for Model Context Protocol (MCP) servers.
+* [google / ax](https://github.com/google/ax) ⭐ 15,246: Agent Executor (AX) is Google's open agentic orchestration runtime
+* [siderolabs / talos](https://github.com/siderolabs/talos) ⭐ 11,676: Talos Linux is a modern Linux distribution built for Kubernetes.
+* [juicedata / juicefs](https://github.com/juicedata/juicefs) ⭐ 14,829: JuiceFS is a distributed POSIX file system built on top of Redis and S3.
+* [safing / portmaster](https://github.com/safing/portmaster) ⭐ 14,286: 🏔 Love Freedom - ❌ Block Mass Surveillance
+* [opentofu / opentofu](https://github.com/opentofu/opentofu) ⭐ 31,170: OpenTofu lets you declaratively manage your cloud infrastructure.
+* [Solr159 / JavBoss](https://github.com/Solr159/JavBoss) ⭐ 1,134: 开箱即用的本地 JAV/视频 刮削、管理、播放软件，支持命令行一键安装和 Docker 部署。只需简单添加目录，即可打造你的私人 JAV/视频 媒体库，带给你顶级的浏览体验，懒人必备。| Your local JAV/video manager.
+* [open-telemetry / opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) ⭐ 5,091: Contrib repository for the OpenTelemetry Collector
 
 #### html
-* [eternity4719 / HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) ⭐ 78,982: 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
-* [open-knowledge-format / open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) ⭐ 614: 
-* [datawhalechina / Agent-Learning-Hub](https://github.com/datawhalechina/Agent-Learning-Hub) ⭐ 9,993: AI Agent 学习路线与资料库收集
-* [twbs / examples](https://github.com/twbs/examples) ⭐ 766: Functional examples of using Bootstrap in common JS frameworks like Webpack, Parcel, Vite, and more!
-* [CoolDude2349 / Offline-HTML-Games-Pack](https://github.com/CoolDude2349/Offline-HTML-Games-Pack) ⭐ 314: 352 offline HTML games, each on a single file
+* [web-platform-tests / wpt](https://github.com/web-platform-tests/wpt) ⭐ 6,341: Test suites for Web platform specs — including WHATWG, W3C, and others
+* [ripienaar / free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐ 145,329: A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
+* [shanraisshan / claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) ⭐ 69,829: from vibe coding to agentic engineering - practice makes claude perfect
+* [nautilus-os / GUST](https://github.com/nautilus-os/GUST) ⭐ 165: GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team. It's a fully static, single HTML file, which allows it to be downloaded, shared, and distributed with ease, and with no reliance on serviceworkers, GUST can be used without the need to host it on an admin-blockable website. Join the Discord! https://discord.gg/Vvwf4rT5uF
+* [whatwg / html](https://github.com/whatwg/html) ⭐ 9,479: HTML Standard
+* [wangzhe3224 / awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) ⭐ 5,521: A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more | 量化交易 | 量化投资
+* [dequelabs / axe-core](https://github.com/dequelabs/axe-core) ⭐ 8,008: Accessibility engine for automated Web UI testing
 
 #### javascript
-* [mksglu / context-mode](https://github.com/mksglu/context-mode) ⭐ 35,812: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-* [freestylefly / awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) ⭐ 36,567: Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
-* [Ylianst / MeshCentral](https://github.com/Ylianst/MeshCentral) ⭐ 7,868: A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.
-* [rorygallagher2024 / glasshouse](https://github.com/rorygallagher2024/glasshouse) ⭐ 2,608: For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.
-* [affaan-m / ECC](https://github.com/affaan-m/ECC) ⭐ 320,834: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-* [addyosmani / agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 123,980: Production-grade engineering skills for AI coding agents.
-* [bilawalsidhu / gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) ⭐ 68,944: God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
-* [projectdiscovery / nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) ⭐ 13,526: Community curated list of templates for the nuclei engine to find security vulnerabilities.
+* [mksglu / context-mode](https://github.com/mksglu/context-mode) ⭐ 36,633: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+* [cloudflare / security-audit-skill](https://github.com/cloudflare/security-audit-skill) ⭐ 85,035: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+* [DietrichGebert / ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 209,258: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+* [serhii-londar / open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 52,252: 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
+* [OpenWhispr / openwhispr](https://github.com/OpenWhispr/openwhispr) ⭐ 13,106: Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.
+* [addyosmani / agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 124,202: Production-grade engineering skills for AI coding agents.
+* [tiagozip / cap](https://github.com/tiagozip/cap) ⭐ 8,694: The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.
+* [citrolabs / ego-lite](https://github.com/citrolabs/ego-lite) ⭐ 27,469: The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+* [projectdiscovery / nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) ⭐ 13,536: Community curated list of templates for the nuclei engine to find security vulnerabilities.
 
 #### php
-* [lizhipay / acg-faka](https://github.com/lizhipay/acg-faka) ⭐ 6,060: 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
+* [Bubka / 2FAuth](https://github.com/Bubka/2FAuth) ⭐ 4,424: A Web app to manage your Two-Factor Authentication (2FA) accounts and generate their security codes
+* [glpi-project / glpi](https://github.com/glpi-project/glpi) ⭐ 6,740: GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
+* [lizhipay / acg-faka](https://github.com/lizhipay/acg-faka) ⭐ 6,071: 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
 * [WordPress / wordpress-develop](https://github.com/WordPress/wordpress-develop) ⭐ 3,528: WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.
-* [opnsense / core](https://github.com/opnsense/core) ⭐ 4,892: OPNsense GUI, API and systems backend
-* [mautic / mautic](https://github.com/mautic/mautic) ⭐ 11,209: Mautic: Open Source Marketing Automation Software.
-* [Bubka / 2FAuth](https://github.com/Bubka/2FAuth) ⭐ 4,403: A Web app to manage your Two-Factor Authentication (2FA) accounts and generate their security codes
-* [digininja / DVWA](https://github.com/digininja/DVWA) ⭐ 14,160: Damn Vulnerable Web Application (DVWA)
-* [glpi-project / glpi](https://github.com/glpi-project/glpi) ⭐ 6,732: GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
-* [openemr / openemr](https://github.com/openemr/openemr) ⭐ 5,684: The most popular open source electronic health records and medical practice management solution.
-* [pterodactyl / panel](https://github.com/pterodactyl/panel) ⭐ 9,580: Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users.
-* [firefly-iii / firefly-iii](https://github.com/firefly-iii/firefly-iii) ⭐ 25,463: Firefly III: a personal finances manager
-* [librenms / librenms](https://github.com/librenms/librenms) ⭐ 5,058: Community-based GPL-licensed network monitoring system
-* [elementor / elementor](https://github.com/elementor/elementor) ⭐ 7,118: The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.
-* [composer / composer](https://github.com/composer/composer) ⭐ 29,599: Dependency Manager for PHP
-* [shopware / shopware](https://github.com/shopware/shopware) ⭐ 3,487: Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
-* [PHPCSStandards / PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) ⭐ 1,576: PHP_CodeSniffer tokenizes PHP files and detects violations of a defined set of coding standards.
-* [espocrm / espocrm](https://github.com/espocrm/espocrm) ⭐ 3,716: EspoCRM – Open Source CRM Application
-* [grokability / snipe-it](https://github.com/grokability/snipe-it) ⭐ 15,363: A free open source IT asset/license management system
-* [googleapis / google-api-php-client-services](https://github.com/googleapis/google-api-php-client-services) ⭐ 1,278: 
+* [WordPress / ai](https://github.com/WordPress/ai) ⭐ 410: AI features and experiments for WordPress. Modular framework for testing AI capabilities.
+* [danielmiessler / SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,261: SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+* [ellite / Wallos](https://github.com/ellite/Wallos) ⭐ 8,976: Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.
+* [composer / composer](https://github.com/composer/composer) ⭐ 29,597: Dependency Manager for PHP
+* [invoiceninja / invoiceninja](https://github.com/invoiceninja/invoiceninja) ⭐ 10,674: A source-available invoice, quote, project and time-tracking app built with Laravel
+* [DataDog / dd-trace-php](https://github.com/DataDog/dd-trace-php) ⭐ 559: Datadog PHP Clients
+* [mautic / mautic](https://github.com/mautic/mautic) ⭐ 11,210: Mautic: Open Source Marketing Automation Software.
+* [nextcloud / server](https://github.com/nextcloud/server) ⭐ 37,791: ☁️ Nextcloud server, a safe home for all your data
+* [librenms / librenms](https://github.com/librenms/librenms) ⭐ 5,060: Community-based GPL-licensed network monitoring system
+* [FreshRSS / FreshRSS](https://github.com/FreshRSS/FreshRSS) ⭐ 16,766: A free, self-hostable news aggregator…
+* [danog / MadelineProto](https://github.com/danog/MadelineProto) ⭐ 3,577: Async PHP client API for the telegram MTProto protocol
+* [roundcube / roundcubemail](https://github.com/roundcube/roundcubemail) ⭐ 7,332: The Roundcube Webmail suite
+* [SuiteCRM / SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ⭐ 5,909: SuiteCRM - Open source CRM for the world
 * [guzzle / guzzle](https://github.com/guzzle/guzzle) ⭐ 23,440: Guzzle, an extensible PHP HTTP client
-* [vimeo / psalm](https://github.com/vimeo/psalm) ⭐ 5,945: A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
-* [filamentphp / filament](https://github.com/filamentphp/filament) ⭐ 32,697: An open-source framework for building polished, maintainable business software with Laravel.
-* [danielmiessler / SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,250: SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
-* [Dolibarr / dolibarr](https://github.com/Dolibarr/dolibarr) ⭐ 7,954: Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
+* [kanboard / kanboard](https://github.com/kanboard/kanboard) ⭐ 10,004: Kanban project management software
+* [aureuserp / aureuserp](https://github.com/aureuserp/aureuserp) ⭐ 12,425: Free and Open Source ERP software
+* [server-status-project / server-status](https://github.com/server-status-project/server-status) ⭐ 406: Simple, modern looking server status page with administration and some nice features, that can run even on shared webhosting
 
 #### rust
-* [magnitudedev / magnitude](https://github.com/magnitudedev/magnitude) ⭐ 16,280: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-* [zed-industries / gpui](https://github.com/zed-industries/gpui) ⭐ 4,428: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-* [juspay / hyperswitch](https://github.com/juspay/hyperswitch) ⭐ 46,471: Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
-* [GeorgeXie2333 / usque-app](https://github.com/GeorgeXie2333/usque-app) ⭐ 904: Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
-* [longbridge / gpui-kit](https://github.com/longbridge/gpui-kit) ⭐ 22,244: Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-* [xai-org / x-algorithm](https://github.com/xai-org/x-algorithm) ⭐ 34,723: Algorithm powering the For You feed on X
-* [martin-olivier / airgorah](https://github.com/martin-olivier/airgorah) ⭐ 7,618: A WiFi security auditing software
-* [slint-ui / slint](https://github.com/slint-ui/slint) ⭐ 24,935: Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
+* [zed-industries / gpui](https://github.com/zed-industries/gpui) ⭐ 5,326: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+* [magnitudedev / magnitude](https://github.com/magnitudedev/magnitude) ⭐ 17,486: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+* [ruvnet / RuView](https://github.com/ruvnet/RuView) ⭐ 107,035: π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+* [jub0t / Concat](https://github.com/jub0t/Concat) ⭐ 26,495: The open-source CapCut alternative (with MCP).
+* [GeorgeXie2333 / usque-app](https://github.com/GeorgeXie2333/usque-app) ⭐ 977: Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
+* [ai-dynamo / dynamo](https://github.com/ai-dynamo/dynamo) ⭐ 8,665: A Datacenter Scale Distributed Inference Serving Framework
+* [longbridge / gpui-kit](https://github.com/longbridge/gpui-kit) ⭐ 22,313: Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+* [juspay / hyperswitch](https://github.com/juspay/hyperswitch) ⭐ 46,568: Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
+* [ShayanAbbas1 / dbdelve](https://github.com/ShayanAbbas1/dbdelve) ⭐ 2,446: Fast and lightweight DB Client made in Rust and GPUI.
 
 #### swift
-* [manaflow-ai / cmux](https://github.com/manaflow-ai/cmux) ⭐ 29,148: Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
-* [TelegramMessenger / Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) ⭐ 9,620: Telegram-iOS
-* [firebase / firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) ⭐ 7,015: Firebase SDK for Apple App Development
-* [vorssaint / vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) ⭐ 38,407: Free and open-source macOS menu bar toolkit.
-* [ARahim3 / DigUp](https://github.com/ARahim3/DigUp) ⭐ 6,816: Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
-* [mozilla-mobile / firefox-ios](https://github.com/mozilla-mobile/firefox-ios) ⭐ 13,083: Firefox for iOS
-* [FluidInference / FluidAudio](https://github.com/FluidInference/FluidAudio) ⭐ 3,391: Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
-* [Beingpax / VoiceInk](https://github.com/Beingpax/VoiceInk) ⭐ 7,331: The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription
-* [ronitsingh10 / FineTune](https://github.com/ronitsingh10/FineTune) ⭐ 10,430: FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
-* [Homebrew / BrewUI](https://github.com/Homebrew/BrewUI) ⭐ 2,957: 📺 Homebrew's official macOS GUI
-* [alejandrobujan / tendedero](https://github.com/alejandrobujan/tendedero) ⭐ 3,561: Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.
+* [xtool-org / xtool](https://github.com/xtool-org/xtool) ⭐ 17,405: Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+* [FrizzleM / SideInstaller](https://github.com/FrizzleM/SideInstaller) ⭐ 2,765: An an app that installs Sidestore on iOS 27, fully on-device
+* [onehumanbeing / esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐ 6,116: Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
+* [nikitabobko / AeroSpace](https://github.com/nikitabobko/AeroSpace) ⭐ 24,106: AeroSpace is an i3-like tiling window manager for macOS
+* [Homebrew / BrewUI](https://github.com/Homebrew/BrewUI) ⭐ 2,968: 📺 Homebrew's official macOS GUI
+* [Mak5er / AirCard](https://github.com/Mak5er/AirCard) ⭐ 7,322: Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)
+* [uzairansaruzi / hermex](https://github.com/uzairansaruzi/hermex) ⭐ 2,178: Native iPhone app for your Hermes agent
+* [coteditor / CotEditor](https://github.com/coteditor/CotEditor) ⭐ 8,776: Lightweight Plain Text Editor for macOS
+* [FluidInference / FluidAudio](https://github.com/FluidInference/FluidAudio) ⭐ 3,399: Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+* [Ebullioscopic / Atoll](https://github.com/Ebullioscopic/Atoll) ⭐ 5,465: Dynamic Island for macOS
 
 #### vue
-* [zyronon / TypeWords](https://github.com/zyronon/TypeWords) ⭐ 12,566: Practice English, one strike, one step forward
-* [FreeTubeApp / FreeTube](https://github.com/FreeTubeApp/FreeTube) ⭐ 22,673: An Open Source YouTube app for privacy
+* [zyronon / TypeWords](https://github.com/zyronon/TypeWords) ⭐ 12,575: Practice English, one strike, one step forward
+* [CorentinTh / it-tools](https://github.com/CorentinTh/it-tools) ⭐ 41,481: Collection of handy online tools for developers, with great UX.
+* [docmirror / dev-sidecar](https://github.com/docmirror/dev-sidecar) ⭐ 25,422: 开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速
+* [HuLaSpark / HuLa](https://github.com/HuLaSpark/HuLa) ⭐ 7,903: 🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）
+* [frappe / crm](https://github.com/frappe/crm) ⭐ 4,120: Fully featured, open source CRM
 * [RikkaApps / websites](https://github.com/RikkaApps/websites) ⭐ 485: Websites for Rikka apps.
-* [wux1an / wxapkg](https://github.com/wux1an/wxapkg) ⭐ 4,471: 跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具
-* [advplyr / audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) ⭐ 2,870: Mobile application for Audiobookshelf
-* [frappe / crm](https://github.com/frappe/crm) ⭐ 4,111: Fully featured, open source CRM
-* [docmirror / dev-sidecar](https://github.com/docmirror/dev-sidecar) ⭐ 25,404: 开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速
-* [CorentinTh / it-tools](https://github.com/CorentinTh/it-tools) ⭐ 41,474: Collection of handy online tools for developers, with great UX.
+* [FreeTubeApp / FreeTube](https://github.com/FreeTubeApp/FreeTube) ⭐ 22,681: An Open Source YouTube app for privacy
+* [hslr-s / sun-panel](https://github.com/hslr-s/sun-panel) ⭐ 5,447: A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、NAS导航面板、Homepage、浏览器首页。
+* [frappe / helpdesk](https://github.com/frappe/helpdesk) ⭐ 3,541: Modern, Streamlined, Free and Open Source Customer Service Software
+* [lissy93 / dashy](https://github.com/lissy93/dashy) ⭐ 27,198: 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
+* [geekgeekrun / geekgeekrun](https://github.com/geekgeekrun/geekgeekrun) ⭐ 3,404: 牛人快跑 - GeekGeekRun，求职找工作自动化工具，基于 Puppeteer、Electron。界面友好，简单易用！开源，免费！快速海投、自动开聊、已读不回提醒、职位信息抓取、不合适职位标记、僵尸职位清理；让你即刻变身成为一台冇得感情的求职机器🤖，找工作不内耗。宝宝不用动，妈妈全自动~祝你收获好Offer！
 * [chaitin / xray](https://github.com/chaitin/xray) ⭐ 11,802: 一款长亭自研的完善的安全评估工具，支持常见 web 安全问题扫描和自定义 poc | 使用之前务必先阅读文档
-* [lissy93 / dashy](https://github.com/lissy93/dashy) ⭐ 27,192: 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
-* [HuLaSpark / HuLa](https://github.com/HuLaSpark/HuLa) ⭐ 7,902: 🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）
-* [DavidHDev / vue-bits](https://github.com/DavidHDev/vue-bits) ⭐ 4,704: An open source collection of animated, interactive & fully customizable Vue components for building stunning, memorable websites.
-* [yangzongzhuan / RuoYi-Vue3](https://github.com/yangzongzhuan/RuoYi-Vue3) ⭐ 6,821: 🎉 (RuoYi)官方仓库 基于SpringBoot，Spring Security，JWT，Vue3 & Vite、Element Plus 的前后端分离权限管理系统
-* [inovector / mixpost](https://github.com/inovector/mixpost) ⭐ 4,005: 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)
-* [AutomaApp / automa](https://github.com/AutomaApp/automa) ⭐ 21,731: A browser extension for automating your browser by connecting blocks
-* [Hunlongyu / ZY-Player](https://github.com/Hunlongyu/ZY-Player) ⭐ 14,519: ▶️
-跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞
-* [geekgeekrun / geekgeekrun](https://github.com/geekgeekrun/geekgeekrun) ⭐ 3,401: 牛人快跑 - GeekGeekRun，求职找工作自动化工具，基于 Puppeteer、Electron。界面友好，简单易用！开源，免费！快速海投、自动开聊、已读不回提醒、职位信息抓取、不合适职位标记、僵尸职位清理；让你即刻变身成为一台冇得感情的求职机器🤖，找工作不内耗。宝宝不用动，妈妈全自动~祝你收获好Offer！
+* [Virtual-Browser / VirtualBrowser](https://github.com/Virtual-Browser/VirtualBrowser) ⭐ 3,331: Free anti fingerprint browser, 指纹浏览器, 隐私浏览器, 防识别浏览器, 反识别浏览器, 防关联浏览器, 免费的web3空投专用指纹浏览器 https://virtualbrowser.cc/?src=github
+* [wux1an / wxapkg](https://github.com/wux1an/wxapkg) ⭐ 4,472: 跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具
+* [inovector / mixpost](https://github.com/inovector/mixpost) ⭐ 4,007: 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)
+* [hefengxian / my-ielts](https://github.com/hefengxian/my-ielts) ⭐ 4,567: 雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.
 
 #### python
-* [langbot-app / LangBot](https://github.com/langbot-app/LangBot) ⭐ 21,618: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-* [forcedotcom / sf-skills](https://github.com/forcedotcom/sf-skills) ⭐ 1,317: Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-* [NousResearch / hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 270,155: The agent that grows with you
-* [hindsightai / hindsight](https://github.com/hindsightai/hindsight) ⭐ 69,589: Hindsight: Agent Memory That Learns
-* [jamiepine / voicebox](https://github.com/jamiepine/voicebox) ⭐ 62,522: The open-source AI voice studio. Clone, dictate, create.
-* [google / artemis](https://github.com/google/artemis) ⭐ 18,895: ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.
-* [Shubhamsaboo / awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 147,560: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-* [Imbad0202 / academic-research-skills](https://github.com/Imbad0202/academic-research-skills) ⭐ 60,374: Academic Research Skills for Claude Code: research → write → review → revise → finalize
-* [majidmanzarpour / threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) ⭐ 3,631: Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
-* [rohitg00 / ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ⭐ 82,947: Learn AI Engineering! Learn it. Build it. Ship it for others.
-* [Graphify-Labs / graphify](https://github.com/Graphify-Labs/graphify) ⭐ 159,491: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-* [langchain-ai / deepagents](https://github.com/langchain-ai/deepagents) ⭐ 31,935: The batteries-included agent harness.
-* [Ar9av / obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) ⭐ 3,918: Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
-* [anthropics / claude-quickstarts](https://github.com/anthropics/claude-quickstarts) ⭐ 22,325: A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
-* [BitterSecurity / Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 10,574: Autonomous Hacking Agent for Red Team
+* [langbot-app / LangBot](https://github.com/langbot-app/LangBot) ⭐ 22,957: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+* [KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) ⭐ 23,433: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+* [hindsightai / hindsight](https://github.com/hindsightai/hindsight) ⭐ 70,746: Hindsight: Agent Memory That Learns
+* [forcedotcom / sf-skills](https://github.com/forcedotcom/sf-skills) ⭐ 1,491: Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+* [MervinPraison / PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 10,020: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+* [BitterSecurity / Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 10,995: Autonomous Hacking Agent for Red Team
+* [freqtrade / freqtrade](https://github.com/freqtrade/freqtrade) ⭐ 57,842: Free, open source crypto trading bot
+* [jamiepine / voicebox](https://github.com/jamiepine/voicebox) ⭐ 62,636: The open-source AI voice studio. Clone, dictate, create.
+* [google-research / harness2](https://github.com/google-research/harness2) ⭐ 28,045: 
+* [majidmanzarpour / threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) ⭐ 3,680: Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+* [vllm-project / vllm-omni](https://github.com/vllm-project/vllm-omni) ⭐ 8,299: A framework for efficient model inference with omni-modality models
+* [usemoss / moss](https://github.com/usemoss/moss) ⭐ 4,560: Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.
+* [browser-use / video-use](https://github.com/browser-use/video-use) ⭐ 32,240: Edit videos with coding agents
+* [psf / black](https://github.com/psf/black) ⭐ 42,284: The uncompromising Python code formatter
+* [D4Vinci / Scrapling](https://github.com/D4Vinci/Scrapling) ⭐ 109,056: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
+* [Kruk2 / jasna](https://github.com/Kruk2/jasna) ⭐ 6,333: Video restoration tool
+* [langchain-ai / langgraph](https://github.com/langchain-ai/langgraph) ⭐ 46,196: Build resilient agents.
+* [ComposioHQ / awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 81,463: A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
 #### typescript
-* [koala73 / worldmonitor](https://github.com/koala73/worldmonitor) ⭐ 92,205: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-* [MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) ⭐ 2,947: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-* [PurpleDoubleD / locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ⭐ 7,207: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
-* [genspark-ai / genoffice](https://github.com/genspark-ai/genoffice) ⭐ 14,124: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
-* [anthropics / claude-code](https://github.com/anthropics/claude-code) ⭐ 158,845: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-* [Bennettxai / FounderOS](https://github.com/Bennettxai/FounderOS) ⭐ 1,680: An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
-* [ruvnet / ruflo](https://github.com/ruvnet/ruflo) ⭐ 84,028: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-* [THU-MAIC / OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) ⭐ 46,689: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
-* [bookorbit / bookorbit](https://github.com/bookorbit/bookorbit) ⭐ 7,470: BookOrbit: Your Reading Space
-* [nightly-labs / openbot](https://github.com/nightly-labs/openbot) ⭐ 16,042: A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
-* [stablyai / orca](https://github.com/stablyai/orca) ⭐ 172,499: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-* [elie222 / inbox-zero](https://github.com/elie222/inbox-zero) ⭐ 13,297: The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.
-* [vercel / eve](https://github.com/vercel/eve) ⭐ 6,250: The Open Framework for Building Agents
-* [honojs / hono](https://github.com/honojs/hono) ⭐ 33,497: Web framework built on Web Standards
-* [pingdotgg / t3code](https://github.com/pingdotgg/t3code) ⭐ 95,758: The best way to control Claude Code, Codex and more from any computer or phone
-* [ahmedkhaleel2004 / gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) ⭐ 19,720: Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
-* [apify / apify-mcp-server](https://github.com/apify/apify-mcp-server) ⭐ 20,238: The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.
+* [koala73 / worldmonitor](https://github.com/koala73/worldmonitor) ⭐ 92,865: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+* [MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) ⭐ 3,302: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+* [garrytan / gstack](https://github.com/garrytan/gstack) ⭐ 143,606: Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+* [genspark-ai / genoffice](https://github.com/genspark-ai/genoffice) ⭐ 14,441: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
+* [ahmedkhaleel2004 / gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) ⭐ 19,817: Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
+* [anthropics / claude-code](https://github.com/anthropics/claude-code) ⭐ 159,002: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+* [ArnasDon / wacrm](https://github.com/ArnasDon/wacrm) ⭐ 4,388: Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+* [arduino / arduino-ide](https://github.com/arduino/arduino-ide) ⭐ 3,508: Arduino IDE 2.x
+* [vercel-labs / json-render](https://github.com/vercel-labs/json-render) ⭐ 20,089: The Generative UI framework
+* [AienTech / dossier](https://github.com/AienTech/dossier) ⭐ 5,879: A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
+* [can1357 / oh-my-pi](https://github.com/can1357/oh-my-pi) ⭐ 40,992: ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+* [THU-MAIC / OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) ⭐ 46,874: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
+* [tradingview / lightweight-charts](https://github.com/tradingview/lightweight-charts) ⭐ 18,257: Performant financial charts built with HTML5 canvas
+* [netease-youdao / LobsterAI](https://github.com/netease-youdao/LobsterAI) ⭐ 6,549: Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
+* [PurpleDoubleD / locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ⭐ 7,969: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+* [stablyai / orca](https://github.com/stablyai/orca) ⭐ 175,612: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+* [pingdotgg / t3code](https://github.com/pingdotgg/t3code) ⭐ 96,930: The best way to control Claude Code, Codex and more from any computer or phone
